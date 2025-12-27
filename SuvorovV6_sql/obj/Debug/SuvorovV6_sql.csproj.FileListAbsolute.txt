@@ -1,0 +1,10 @@
+C:\Users\st325l-01\source\repos\SuvorovV6_sql\SuvorovV6_sql\bin\Debug\SuvorovV6_sql.exe.config
+C:\Users\st325l-01\source\repos\SuvorovV6_sql\SuvorovV6_sql\bin\Debug\SuvorovV6_sql.exe
+C:\Users\st325l-01\source\repos\SuvorovV6_sql\SuvorovV6_sql\bin\Debug\SuvorovV6_sql.pdb
+C:\Users\st325l-01\source\repos\SuvorovV6_sql\SuvorovV6_sql\obj\Debug\SuvorovV6_sql.csproj.AssemblyReference.cache
+C:\Users\st325l-01\source\repos\SuvorovV6_sql\SuvorovV6_sql\obj\Debug\SuvorovV6_sql.Form1.resources
+C:\Users\st325l-01\source\repos\SuvorovV6_sql\SuvorovV6_sql\obj\Debug\SuvorovV6_sql.Properties.Resources.resources
+C:\Users\st325l-01\source\repos\SuvorovV6_sql\SuvorovV6_sql\obj\Debug\SuvorovV6_sql.csproj.GenerateResource.cache
+C:\Users\st325l-01\source\repos\SuvorovV6_sql\SuvorovV6_sql\obj\Debug\SuvorovV6_sql.csproj.CoreCompileInputs.cache
+C:\Users\st325l-01\source\repos\SuvorovV6_sql\SuvorovV6_sql\obj\Debug\SuvorovV6_sql.exe
+C:\Users\st325l-01\source\repos\SuvorovV6_sql\SuvorovV6_sql\obj\Debug\SuvorovV6_sql.pdb
